@@ -6,6 +6,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 - [Wallets](#wallets)
 - [Exchanges](#exchanges)
+- [Pooling Coordinators](#pooling-coordinators)
 - [Mining Pools](#mining-pools)
 - [Block Explorers](#block-explorers)
 - [Dashboards](#dashboards)
@@ -24,9 +25,13 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 - [Scruplex](https://scruple.xyz) - Trade Scruple (`XSL`) for Bitcoin.
 
+## Pooling Coordinators
+
+- [Scruple-pool](https://github.com/TekkadanPlays/scruple-pool) - Standalone headless pure-Rust PPLNS mining pool coordinator; zero web-framework lock-in.
+
 ## Mining Pools
 
-- [pool.mycelium.social](https://pool.mycelium.social/) - Scruple (`XSL` / `℈`) PPLNS mining pool.
+- [Mycelium.social Pool](https://pool.mycelium.social/) - Scruple (`XSL` / `℈`) PPLNS mining pool.
 - [Shaving Kiwi Pool](https://pool.shaving.kiwi/) - Scruple (`XSL`) mining pool.
 
 ## Block Explorers
