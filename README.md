@@ -61,6 +61,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 ## Servers and Libraries
 
 - [Electuary](https://electuary.xyz) - Electrum-style server with Rust, Kotlin and JavaScript client libraries for building apps on Scruple (`XSL`) without running a full node. Unlike Electrum, the server isn't told which addresses you're interested in. Early release, unaudited ([GitHub](https://github.com/Letdown2491/electuary)).
+- [Scruple PayJoin](https://github.com/jrsd86/scruple-payjoin) - Experimental Rust prototype for two-party payments without a third-party coordinator or consensus changes. Local devnet only, unaudited.
 
 ## Self-Hosted Packages
 
