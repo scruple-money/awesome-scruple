@@ -53,6 +53,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 ## Faucets
 - [Graindrop](https://github.com/scuba323/graindrop) - Self-hosted Scruple (`XSL` / `℈`) faucet with Bech32m validation, PoW anti-spam, Nostr WoT gating, and nsite support.
+- [Scruple PoW Faucet](https://faucet.xport.top) - Browser-based Scruple (`XSL` / `℈`) Proof-of-Work faucet powered by Rust + WebAssembly RandomX (`scruple-pool-v1`), paying out grains directly to `xsl1p...` Bech32m addresses with zero installation or accounts.
 
 ## Payment Gateways
 
