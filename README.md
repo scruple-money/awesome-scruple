@@ -13,6 +13,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [Faucets](#faucets)
 - [Payment Gateways](#payment-gateways)
 - [Servers and Libraries](#servers-and-libraries)
+- [Hardware](#hardware)
 - [Self-Hosted Packages](#self-hosted-packages)
 - [Official Links](#official-links)
 - [Contributing](#contributing)
@@ -62,6 +63,10 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 - [Electuary](https://electuary.xyz) - Electrum-style server with Rust, Kotlin and JavaScript client libraries for building apps on Scruple (`XSL`) without running a full node. Unlike Electrum, the server isn't told which addresses you're interested in. Early release, unaudited ([GitHub](https://github.com/Letdown2491/electuary)).
 - [Scruple PayJoin](https://github.com/jrsd86/scruple-payjoin) - Experimental Rust prototype for two-party payments without a third-party coordinator or consensus changes. Local devnet only, unaudited.
+
+## Hardware
+
+- [Scruple × TTGO T-Display](https://git.vanderwarker.family/has/) - ESP32 firmware sketches for the LILYGO TTGO T-Display (`XslChime` block clock, `XslWatch` node sentry, `XslMap` peer topology, `XslTill` ScruplePay QR display, and `XslGlyph` block art).
 
 ## Self-Hosted Packages
 
