@@ -23,6 +23,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [Garner Wallet for browsers](https://github.com/Letdown2491/garner-extension) - Community browser extension wallet for Scruple (`XSL`), for Chrome and Firefox. Garner Wallet's sibling, with the same privacy: servers aren't told your addresses. Built on [Electuary](https://electuary.xyz). Early release, unaudited ([download](https://github.com/Letdown2491/garner-extension/releases/latest)).
 - [Scruple Android](https://github.com/scruple-money/scruple-android) - Official non-custodial Android HD wallet, RandomX mobile miner, and JSON-RPC node manager.
 - [Scruple Core GUI & CLI](https://github.com/scruple-money/scruple) - Official desktop GUI and CLI wallet bundled with the full node.
+- [Scrumple](https://git.vanderwarker.family/stephen/scrumple) - Browser extension wallet (`window.scruple` provider) for Scruple (`XSL` / `℈`) with SQIsign Round-3 WASM signing, v2 M-of-N multisig, and SIP-0002 federated eCash.
 
 ## Exchanges
 
