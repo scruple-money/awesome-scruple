@@ -13,6 +13,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [Faucets](#faucets)
 - [Payment Gateways](#payment-gateways)
 - [Gaming](#gaming)
+- [Nostr Clients](#nostr-clients)
 - [Servers and Libraries](#servers-and-libraries)
 - [Hardware](#hardware)
 - [Self-Hosted Packages](#self-hosted-packages)
@@ -66,6 +67,11 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 - [Satoshi Stacks](https://satoshistacks.com) - Online no-limit Texas Hold'em poker site with Nostr sign-in.
 - [Scruple Casino](https://casino.utxo.one) - Provably fair Scruple (`XSL`) eCash casino with Blackjack, Roulette, Baccarat, Craps, Keno, Plinko, Mines, and more.
+
+## Nostr Clients
+
+- [Satori](https://zapstore.dev/apps/io.github.letdown2491.satori.android) - Android Nostr client for posts, feeds, and private messages with on-device spam filtering, a built-in Scruple (`XSL`) eCash wallet, and Scruple eCash zaps and tipping (also supports Lightning via NWC). Open source, MIT.
+- [Scroop](https://zapstore.dev/apps/com.scroop.app) - Minimal, performant Android Nostr client with a built-in post-quantum Scruple (`XSL`) eCash wallet and Scruple Tips (kind:9322), plus live streams, NIP-29 groups, hashtag feeds, NIP-50 search, and on-device spam detection. Open source, MIT.
 
 ## Servers and Libraries
 
