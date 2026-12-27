@@ -12,6 +12,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [Dashboards](#dashboards)
 - [Faucets](#faucets)
 - [Payment Gateways](#payment-gateways)
+- [Gaming](#gaming)
 - [Servers and Libraries](#servers-and-libraries)
 - [Hardware](#hardware)
 - [Self-Hosted Packages](#self-hosted-packages)
@@ -60,6 +61,11 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 ## Payment Gateways
 
 - [ScruplePay](https://github.com/scruple-money/scruple-pay) - Official open-source, self-hosted payment processor and checkout server for Scruple (`XSL`).
+
+## Gaming
+
+- [Satoshi Stacks](https://satoshistacks.com) - Online no-limit Texas Hold'em poker site with Nostr sign-in.
+- [Scruple Casino](https://casino.utxo.one) - Provably fair Scruple (`XSL`) eCash casino with Blackjack, Roulette, Baccarat, Craps, Keno, Plinko, Mines, and more.
 
 ## Servers and Libraries
 
