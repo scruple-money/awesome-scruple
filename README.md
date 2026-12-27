@@ -29,7 +29,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 
 ## Exchanges
 
-- [Scruplex](https://scruple.xyz) - Trade Scruple (`XSL`) for Bitcoin.
+- [Scruple Talk P2P Trading Post](https://talk.scruple.money/c/p2p-trading) - Peer-to-peer Scruple (`XSL`) for Bitcoin trading post with an on-site orderbook and settlement coordination.
 
 ## Pooling Coordinators
 
