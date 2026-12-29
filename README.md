@@ -45,6 +45,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [GrainsReaper](https://pool.grainsreaper.com) - Scruple (`XSL` / `℈`) PPLNS mining pool with .9% fee. 0.001 XSL payouts.
 - [spool.99kb.zip](https://spool.99kb.zip/) - Whoever's Scruple (`XSL`) Pool.
 - [Nostr Scruple Pool](https://xsl.nostrwat.ch) - Scruple (`XSL` / `℈`) PPLNS mining pool (`wss://xsl.nostrwat.ch/ws`) with 1% fee.
+- [Scruple Party](https://scruple.party) - Mario Party themed competitive mining pool (`wss://scruple.party/ws`).
 
 
 ## Block Explorers
