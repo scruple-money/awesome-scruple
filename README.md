@@ -46,6 +46,7 @@ A curated list of community projects, tools, and resources for the **Scruple (`X
 - [spool.99kb.zip](https://spool.99kb.zip/) - Whoever's Scruple (`XSL`) Pool.
 - [Nostr Scruple Pool](https://xsl.nostrwat.ch) - Scruple (`XSL` / `℈`) PPLNS mining pool (`wss://xsl.nostrwat.ch/ws`) with 1% fee.
 - [Scruple Party](https://scruple.party) - Mario Party themed competitive mining pool (`wss://scruple.party/ws`).
+- [fiatjaf's drivechain scruple pool](https://pool.fiatjaf.com/) - Scruple (`XSL` / `℈`) PPLNS mining pool (`wss://pool.fiatjaf.com/ws`) with 0.5% fee, 0.1 XSL minimum payout, and drivechain merge-mining.
 
 
 ## Block Explorers
